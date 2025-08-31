@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendra</title>
+    <link rel="icon" type="image/x-icon" href="programmer_5024509.png">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header> 
+        <div class="container">
+            <div class="nama">
+                <h1>Rendra Gadhing</h1>
+            </div>
+        <div class="navigation">
+        <nav><a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#Kontak">Kontak</a>
+            <a href="#hobi">Hobi</a>
+        </nav> </div>
+        </div>
+    </header>
+
+    <main> 
+        <section id="about"> 
+            <div class="container">
+            <h2>About Me</h2>
+            <p>Halo, saya Rendra dari SMK 8 jurusan perangkat lunak dan gim, saya memiliki minat yang besar dalam pengembangan web dan desain antarmuka pengguna. Saya telah mengerjakan beberapa proyek yang melibatkan HTML, CSS, dan JavaScript.</p>
+            </div>
+            <div class = "container2">
+                <div class="profile-pic">
+                    <img src="programmer_5024509.png" alt="Profile Picture" width="150">
+                    <h4> Rendra Gadhing Pamungkas</h4>
+                    <p> XI PPLG 3 - SMKN 8 Semarang</p><br>
+                    <p> Jurusan Keahlian Saya</p>
+                   <div class="grip"> <div class="skill">
+                        <div class="skill-item">Frontend</div>
+                        <div class="skill-item">Backend</div>
+                        <div class="skill-item">Databases</div>
+                        <div class="skill-item">Gim</div>
+                    </div></div>
+            </div>
+            </div>
+        </section>
+        <section id="projects">
+            <div class="grid">
+                <article class = "gim">
+                    <h3>Gim</h3>
+                    <p> Game sederhana dari unity, game adventure yang menarik</p>
+                </article>
+                <article class="web">
+                    <h3>Web</h3>
+                    <p> web sederhana dari html,css, dan JavaScript </p>
+                </article>
+                <article class="mobile">
+                    <h3>Mobile</h3>
+                    <p>Aplikasi mobile sederhana membuat form biodata</p>
+                </article>
+            </div>
+        </section>
+        <section id="Kontak">
+            <h2>Meh</h2>
+            <div class="card">
+                <p> Saya belajar web programming ketika saat saya pertama kali masuk jurusan PPLG. Awal masuk saya gatau di PPLG itu harus belajar apa saja, karena tidak mempunyai kenalan kaka kelas.</p>
+                <div class="kontak">
+                    <h3>Kontak Saya</h3>
+                    <button id="kontak" onclick="kontak()">Hubungi</button>
+                </div>
+            </div>
+        </section>
+        <section id="hobi">
+            <h2>Hobi Saya</h2>
+            <div class="card">
+                <p> Hobi saya adalah menjadi fotografer, saya memiliki minat juga di fotografi. Rencana Awal mau masuk dkv saja, namun saya tidak bisa menggambar hingga akhirnya saya memiliki pplg ini. Saya memilih PPLG berdasarkan presentase peluang kerja, ternyata di PPLG sendiri ada banyak sekali percabangan.</p>
+              <div class="baris"> <picture>
+                    <img src="IMG-20250508-WA0039.jpg" alt="Hobi Fotografi">
+                    <img src="IMG-20250508-WA0123.jpg" alt="Hobi Fotografi">
+                    <img src="IMG-20250508-WA0065 (1).jpg" alt="Hobi Fotografi">
+                    <img src="IMG-20250508-WA0102.jpg" alt="Hobi Fotografi">
+                    <img src="IMG-20250508-WA0060.jpg" alt="Hobi Fotografi" >
+                    <img src="IMG-20250508-WA0134.jpg" alt="Hobi Fotografi">
+                </picture></div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 Rendra Gadhing. All rights reserved.</p>
+    </footer>
+    <script src="h.js">
+        function kontak(){
+    const btn = document.getElementById("kontak");
+    btn.addEventListener("click", function() {
+        alert("Terima kasih telah menghubungi saya!");
+        window.location.href = "https://wa.me/+62895366900501";
+    });
+}
+    </script>
+</body>
+</html>
